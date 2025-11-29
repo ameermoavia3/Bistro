@@ -1,0 +1,554 @@
+.navbar-nav {
+    margin-left: 0 !important;
+}
+
+
+
+/* Navbar links active state */
+.navbar-nav .nav-link.active {
+    color: blue !important;
+    font-size: 1.2rem;
+     font-weight: 600;
+     transition: all 0.3s ease;
+    
+}
+
+/* Optional: hover effect */
+.navbar-nav .nav-link:hover {
+    color: blue;
+    font-size: 1.2rem;
+}
+
+
+
+
+
+.icons {
+    margin-right: 0 !important;
+    font-size: x-large;
+}
+
+
+.hero-section {
+    height: 600px;
+    width: 100%;
+    background-image: url('images/restaurant-background-2ez77umko2vj5w02.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.button1 {
+    position: absolute;
+    bottom: 100px;
+    left: 40%;
+    width: 120px;
+    height: 45px;
+}
+
+
+.button2 {
+    position: absolute;
+    bottom: 100px;
+    left: 52%;
+    width: 150px;
+    height: 45px;
+}
+
+.button1:hover {
+    background-color: blue;
+    border: none;
+    color: white;
+}
+
+.button2:hover {
+    background-color: blue;
+    border: none;
+    color: white;
+}
+
+
+
+.hero-section img {
+    position: absolute;
+    bottom: 250px;
+    left: 45%;
+    width: 150px;
+}
+
+
+.hero-section p {
+    position: absolute;
+    bottom: 160px;
+    left: 31%;
+
+    color: white;
+    font-size: 70px;
+    font-weight: 500;
+}
+
+
+
+
+
+.section3 img {
+    max-width: 350px;
+    border-radius: 10px;
+    height: auto;
+    width: 100%;
+}
+
+.section3 button {
+    background-color: blue;
+    color: white;
+    transition: all 0.4s ease;
+    /* smooth animation */
+    position: relative;
+}
+
+.section3 button:hover {
+    background-color: blue;
+    border: none;
+    transform: translateX(20px);
+    color: white;
+}
+
+
+
+
+
+.p1 {
+    color: blue;
+    font-weight: 400;
+    
+    
+    line-height: 1;
+}
+
+.p2 {
+    font-size: 70px;
+    font-weight: 400;
+    line-height: 1;
+    margin-right: -50px;
+}
+
+.p3 {
+    max-width: 100%;
+    line-height: 1.6;
+    text-align: justify;
+    color: #333;
+    font-size: 16px;
+}
+
+
+/* section 4 */
+
+/* 🔹 Section 4 – Heading Text */
+.section4 .p1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    text-align: center;
+    font-style: italic;
+    margin: 0;
+    margin-top: 50px;
+}
+
+/* 🔹 Section 4 – Main Title */
+.section4 .p2 {
+    font-size: 40px;
+    text-align: center;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+.img-box {
+    width: 100%;        
+    max-width: 300px;   
+    height: 350px;      
+    margin-top: 50px;
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+    margin-left: auto;  
+    margin-right: auto;
+    margin-bottom: 100px;
+}
+
+
+@media (max-width: 768px) {
+    .img-box {
+        height: 280px;
+        max-width:260px ;
+        margin-top: 20px;   /* kam kar diya */
+        margin-bottom: 20px;
+    }
+
+      .section7 img {
+        margin-bottom: 20px; /* ya jitna gap chahiye */
+    }
+}
+
+
+/* 🔹 Section 5 – Image inside Image Box */
+.img-box img {
+    width: 100%;       
+    height: 100%;      
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* 🔹 Section 5 – Image Hover Zoom Effect */
+.img-box:hover img {
+    transform: scale(1.15);
+}
+
+
+/* 🔹 Section 5 – Center Button on Each Image */
+.center-btn {
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    width: 100px;
+}
+
+/* 🔹 Section 5 – Button Hover Color Change */
+.center-btn:hover {
+    background-color: blue;
+    color: white;
+}
+
+
+
+/* section 7 */
+
+.section7 {
+    width: 100%;
+    background-color: #f8f9fa;
+    padding: 50px 0;
+}
+
+
+.section7 img {
+    display: block;            /* required for margin auto */
+    margin-left: auto;
+    margin-right: auto;        /* center mobile */
+    max-width: 281.73px;       /* desktop size */
+    width: 100%;               /* responsive on mobile */
+    height: 350px;
+    border-radius: 10px;
+}
+
+
+
+.width {
+    width: 225px;
+}
+
+
+.form-control:focus {
+    border-color: blue !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 0, 0, 0.25) !important;
+}
+
+
+.section7 button {
+    background-color: blue;
+    color: white;
+    transition: all 0.4s ease;
+    /* smooth animation */
+    position: relative;
+    margin-left: auto;
+    margin-top: 10px;
+
+}
+
+.section7 button:hover {
+    background-color: blue;
+    border: none;
+    transform: translateX(20px);
+    color: white;
+}
+
+
+.section7 .p1 {
+    color: blue;
+   
+}
+
+
+.section7 .p2 {
+    color: blue;
+    font-size: 40px;
+    margin-left: 0;
+    text-align: center;
+}
+
+
+
+/* section 8 */
+
+
+.section8 {
+    margin-top: 50px;
+
+}
+
+
+.section8 .p1 {
+    color: blue;
+    font-size: 30px;
+}
+
+
+.section8 .star {
+    margin-left: 375px;
+       text-align: left; 
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    display: none;
+}
+
+
+/* Circle Indicators */
+.carousel-indicators [data-bs-target] {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background-color: black !important;
+    margin: 5px !important;
+
+}
+
+/* Active Dot */
+.carousel-indicators .active {
+    background-color: black !important;
+}
+
+/* Hide arrows */
+.carousel-control-prev,
+.carousel-control-next {
+    display: none !important;
+}
+
+
+.carousel-indicators {
+    bottom: -50px !important;
+}
+
+
+
+.section9 {
+    margin-top: 100px;
+}
+
+
+.section10 img {
+    display: block;       
+    margin-left: auto;
+    margin-right: auto;
+    height: 200px;
+    width: 200px;
+}
+
+
+
+
+
+.section11 .input-group {
+    width: 300px;
+    margin-left: 10px;
+    border-radius: 20px;
+    height: 40px;
+}
+
+
+.section11 h2{
+    color: blue;
+}
+
+.section11 h3 {
+    color: blue;
+}
+
+
+.section11 button {
+    color: white;
+    background-color: blue ;
+}
+
+
+.footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.footer h5 {
+    color: blue;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: blue;
+}
+
+.footer button {
+    color: white;
+    background-color: blue;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.address {
+    color: #999;
+    line-height: 1.6;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    margin-top: 30px;
+    color: #999;
+    text-align: center;
+}
+
+
+/* media queries */
+
+
+/* small size */
+
+@media (min-width: 0px) and (max-width: 575px) {
+  .hero-section .button1 {
+      margin-left: -100px !important;
+    
+      margin-top: 50px !important;
+  }
+
+  .hero-section p {
+    margin-top: 50px !important;
+  }
+
+ .hero-section img {
+    margin-bottom: 80px;
+    margin-left: -60px;
+  }
+
+   .hero-section p {
+    margin-top: 150px !important;
+    margin-left: -70px;
+    
+  }
+
+  .hero-section p span {
+    margin-left: 70px;
+  }
+
+   .section8 .star {
+        margin-left: 150px;  /* adjust as per design */
+    }
+
+    .carousel-item p{
+        text-align: center;
+    }
+
+   
+}
+
+
+
+
+/* Mobile: buttons vertical, full width */
+@media (min-width: 576px) and (max-width: 767px) {
+  .hero-section .button1 {
+      margin-left: -80px !important;
+      
+  }
+
+  .hero-section img {
+    margin-bottom: 80px;
+    margin-left: -60px;
+  }
+
+   .hero-section .button2 {
+      margin-left: 1px !important;
+     
+  }
+
+  .hero-section p {
+    margin-top: 150px !important;
+    margin-left: -70px;
+    
+  }
+
+  .hero-section p span {
+    margin-left: 80px;
+  }
+
+  .section8 .star {
+        margin-left: 0;       /* center or left align for small screens */
+        text-align: center;
+}
+
+
+    .carousel-item p {
+        max-width: 90%;        /* text width kam kar diya */
+    }
+}
+
+/* md+ screens: horizontal buttons & spacing fix */
+@media (min-width: 768px) and (max-width: 992px) {
+  .hero-section .button1 {
+      margin-left: -50px !important;
+      display: flex;
+      flex-direction: column;
+  }
+
+     .section8 .star {
+        margin-left: 200px;  /* adjust as per design */
+    }
+
+  .hero-section p {
+    margin-left: -100px;
+    margin-bottom: 30px;
+  }
+}
+
+
+/* large size */
+
+@media (min-width: 992px) and (max-width: 1115px) {
+  .hero-section .button1 {
+      margin-left: -20px !important;
+   
+  }
+
+    .hero-section p {
+    margin-left: -50px;
+    margin-bottom: 30px;
+  }
+}
+
+
+
+
+
+
